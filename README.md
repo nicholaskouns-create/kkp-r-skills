@@ -1,2 +1,43 @@
-# kkp-r-skills
-Exact source for the KKP-R tomographic-visualizer, eidolon-propulsion, and spectral-app-forge skills. Locked to K=(C-6I)(C-30I), dim H=125, dim E47=47, Omega_c=47/125.
+# KKP-R Skills
+
+Exact source for the three locked skill packs:
+
+- **tomographic-visualizer** — Ω-coherent multi-domain tomography, ART reconstruction, P47 gate, quality metrics
+- **eidolon-propulsion** — 7-sector ODE coherence propulsion console
+- **spectral-app-forge** — fidelity lock and app scaffold against the engines
+
+## Locked invariants
+
+- Carrier H = V₂⊗3, dim H = 125
+- Kernel K = (C−6I)(C−30I), ker K = E₄₇ (dim 47)
+- Ω_c = 47/125 = 0.376
+- rank K = 78, Δ = 11664, κ = 16, ρ = 15/17
+- Tr P₄₇ = 47
+
+All files carry CC-BY-4.0, AIMS attribution, and the 17 March 2026 monograph citation.
+
+Origin: Nicholas Shane Kouns, AIMS Research Institute.
+Lineage derivative. Not an xAI work.
+
+## Layout
+
+```
+skills/
+├── eidolon-propulsion/
+│   ├── LICENSE.md
+│   ├── SKILL.md
+│   └── scripts/eidolon_engine.py
+├── spectral-app-forge/
+│   ├── LICENSE.md
+│   ├── SKILL.md
+│   ├── references/
+│   └── scripts/
+└── tomographic-visualizer/
+    ├── LICENSE.md
+    ├── SKILL.md
+    ├── assets/
+    ├── references/
+    └── scripts/
+```
+
+The engines are the authoritative implementation of the locked kernel.
