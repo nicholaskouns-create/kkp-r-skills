@@ -45,3 +45,12 @@ The engines are the authoritative implementation of the locked kernel.
 ## City navigation
 
 [KKP-R Spectral Studio](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/spectral-studio/) · [Share Card Index](https://nicholaskouns-create.github.io/E47-Kartekeya/share-cards/all/)
+
+<!-- sf-continuity:start -->
+## Continue the inquiry
+
+- [Identity](https://nicholaskouns-create.github.io/Identity/) — formal invariants and machine-checked mathematics.
+- [BĀRÛ](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/baru/) — comparative feature extraction and consistency operators.
+- [Quantum circuit](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/) — executable representation.
+- [Mathematical City](https://nicholaskouns-create.github.io/) — explore the independent research surfaces.
+<!-- sf-continuity:end -->
