@@ -53,4 +53,6 @@ The engines are the authoritative implementation of the locked kernel.
 - [BĀRÛ](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/baru/) — comparative feature extraction and consistency operators.
 - [Quantum circuit](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/) — executable representation.
 - [Mathematical City](https://nicholaskouns-create.github.io/) — explore the independent research surfaces.
+- [Auth Kernel](https://nicholaskouns-create.github.io/auth-kernel/) — authorization and record integrity.
+- [Continuity Atlas](https://nicholaskouns-create.github.io/continuity/) — optional closed research circuits.
 <!-- sf-continuity:end -->
