@@ -1,5 +1,7 @@
 # KKP-R Skills
 
+> **The paper:** N. S. Kouns, [Moment selection in tensor powers of SU(2) representations: Fibonacci–Lucas carriers and a Pell ladder](https://doi.org/10.5281/zenodo.25579297), preprint, 2026. DOI 10.5281/zenodo.25579297.
+
 Exact source for the three locked skill packs:
 
 - **tomographic-visualizer** — Ω-coherent multi-domain tomography, ART reconstruction, P47 gate, quality metrics
